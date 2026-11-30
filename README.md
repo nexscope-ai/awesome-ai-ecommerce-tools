@@ -53,6 +53,8 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 
 **[Viral Launch](https://viral-launch.com)** — Amazon product research and market intelligence; confirm current availability with the provider
 
+**[ReplicaChina](https://replicachina.com)** — Free AI visual and keyword search tool for discovering China suppliers from product photos, social screenshots, or SKU codes, showing indicative USD/EUR price ranges and free WhatsApp supplier contacts (independent discovery tool; does not sell products)
+
 ### Trend Analysis & Forecasting
 
 **[Trend Hunter AI](https://www.trendhunter.com/ai)** — AI-powered trend analysis for product development and marketing
