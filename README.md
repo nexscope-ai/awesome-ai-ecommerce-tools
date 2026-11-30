@@ -216,6 +216,13 @@ See [Dynamic Yield](#revenue-optimization) for this use case.
 
 **[Meltwater Influencer Marketing (Klear)](https://www.meltwater.com/en/blog/meltwater-influencer-marketing-user-guide-klear)** — Influencer discovery, campaign management, and measurement within Meltwater.
 
+**[Onyxcine Lens](https://onyxcine.com/lens)** - Browser-based TikTok Shop research copilot and AI script generator for creators and social commerce brands
+- **What it does**: Surfaces TikTok Shop niche saturation, organic vs. Spark Ads detection, channel median views, buyer-intent comment grouping, and AI script generation inside Chrome
+- **Key features**: Instant Spark Ads vs. organic badge detection, true channel median view scoring, local comment sorting, 30 transcripts/day on free tier, and read-only browser safety
+- **Pricing**: Free ($0/month, no sign-in required), Pro ($9.90/month), VIP ($29/month) — verified at https://onyxcine.com/pricing
+- **Best for**: US TikTok Shop affiliates, social commerce creators, and creator management agencies
+- **AI capabilities**: AI Script Copilot for hook and product-pitch drafting plus automated buyer-intent clustering across video comments
+
 ---
 
 ## Voice & Conversational Commerce
