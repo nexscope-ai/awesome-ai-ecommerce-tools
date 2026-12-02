@@ -198,6 +198,13 @@ See [Dynamic Yield](#revenue-optimization) for this use case.
 
 **[Clearscope](https://www.clearscope.io)** — SEO content optimization using natural language processing
 
+**[Akii Schema Markup](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/v3.0.4/skills/schema-markup)** - Claude Code skill for creating and checking JSON-LD on a single product page.
+- **What it does**: Produces or audits Schema.org markup and proposes focused changes for review.
+- **Key features**: Product and Offer markup, AggregateRating and Review for supported page content, and JSON-LD validation.
+- **Pricing**: Free MIT-licensed skill. Claude Code access and model usage may cost separately. [Release v3.0.4](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/releases/tag/v3.0.4) (December 2, 2026).
+- **Best for**: Store developers maintaining structured data on product detail pages.
+- **AI capabilities**: Uses Claude Code's model to generate or audit JSON-LD from supplied page content and explain schema issues.
+
 ### Content Optimization
 
 **[MarketMuse](https://www.marketmuse.com)** — Content planning, optimization, and competitive analysis
