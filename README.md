@@ -98,6 +98,13 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 
 **[Synthesia](https://www.synthesia.io)** — Create presenter-style videos with AI avatars and multilingual voice options.
 
+**[VideoGen](https://videogen.io/video-editor-for-ecommerce)** - AI video creation for e-commerce product marketing
+- **What it does**: Builds editable product videos and ads from planned storyboards, product imagery, or scripts
+- **Key features**: Scene-by-scene storyboard planning, AI-generated visuals, editable video projects, multiple ad formats
+- **Pricing**: From $19 per user/month, billed yearly
+- **Best for**: E-commerce brands and agencies creating product ads
+- **AI capabilities**: Generates scene visuals, voiceovers, and video assets from user direction
+
 ---
 
 ## Customer Service & Support
