@@ -114,6 +114,13 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 
 **[Voiceflow](https://www.voiceflow.com)** — Build voice and chat assistants for e-commerce customer service
 
+**[Workforce Wave](https://www.workforcewave.com)** - AI voice agents for phone-based customer service
+- **What it does**: Answers and makes phone calls for e-commerce and SMB support teams — handles inbound order/support calls, books appointments, and runs outbound follow-up campaigns 24/7
+- **Key features**: Multilingual voice agents, appointment scheduling, HIPAA-compliant option, live call handoff
+- **Pricing**: Custom pricing, contact for quote
+- **Best for**: E-commerce and SMB teams wanting to automate phone-based customer service without hiring more reps
+- **AI capabilities**: Real-time voice conversation, intent recognition, CRM/booking integration
+
 ---
 
 ## Pricing & Revenue Optimization
