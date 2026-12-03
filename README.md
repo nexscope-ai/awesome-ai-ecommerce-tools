@@ -118,6 +118,8 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 
 ## Pricing & Revenue Optimization
 
+- [FlipWorth](https://flipworth.silentdirectivellc.com/?utm_source=awesome-ai-ecommerce-tools&utm_medium=resource-directory) - Photo-based resale price research for secondhand sellers: snap an item and get an estimated resale range, a buy or pass verdict, a suggested list price and where to sell it. Free to try in the browser, also on iPhone.
+
 ### Dynamic Pricing
 
 **[Prisync](https://prisync.com)** — Monitors competitor prices and optimizes pricing strategies automatically
