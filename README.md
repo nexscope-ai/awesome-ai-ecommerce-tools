@@ -88,6 +88,13 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 
 **[Adobe Firefly](https://www.adobe.com/products/firefly.html)** — Adobe’s generative creative tools for images and other media. Check the selected feature’s usage and licensing terms.
 
+**[Lunalisa](https://luna-lisa.art)** - AI creative workspace for product photography and marketing visuals
+- **What it does**: Generates and edits product photos, marketing posters, and white-background listing images from text prompts or reference media, then extends approved stills into motion
+- **Key features**: 13 image models and 22 video models (including Nano Banana, Seedream, GPT Image 2, Kling, Veo), stills up to 1K/2K/4K across 16 aspect ratios, image-to-video and video-to-video
+- **Pricing**: Freemium, new accounts start on free credits
+- **Best for**: Ecommerce sellers, designers, and creative teams producing listing and marketing imagery
+- **AI capabilities**: Multi-model text-to-image and image-to-video generation, reference-based editing, product-focused workflows
+
 ### Video Content
 
 **[ByteDance Seedance](https://seed.bytedance.com/en/seedance)** — ByteDance’s video generation model family. Use the official model pages for capabilities and supported access routes.
