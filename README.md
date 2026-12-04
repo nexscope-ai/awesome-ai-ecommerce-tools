@@ -94,6 +94,8 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 
 **[Google Veo](https://deepmind.google/models/veo/)** — Google DeepMind’s video generation model family; output and access depend on the selected model and product.
 
+**[Kling AI](https://kling.ai/)** — Official AI video and image generation studio, developer API (`https://kling.ai/dev`), and OAuth 2.1 remote MCP plugin (`https://github.com/klingai-tech/claude-plugin`) for product videos, image-to-video, multi-reference consistency (`omni_ref_video`), and reusable product/character Elements.
+
 **[Runway](https://runwayml.com/)** — AI tools for generating and editing video and other creative media.
 
 **[Synthesia](https://www.synthesia.io)** — Create presenter-style videos with AI avatars and multilingual voice options.
