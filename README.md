@@ -234,6 +234,8 @@ See [Voiceflow](#voice-assistants--voice-commerce) for this use case.
 
 **[Hugging Face](https://huggingface.co)** — Model, dataset, and application hub with tools for AI development
 
+**[IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent)** — Ed25519-signed prepaid spend-only commerce API, OpenAPI 3.0.3, and MIT MCP servers ([IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp)) for issuing virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards with zero crypto-withdrawal endpoints
+
 ---
 
 ## Learning Resources
