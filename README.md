@@ -52,6 +52,12 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 **[Helium 10](https://www.helium10.com)** — Amazon product research, keyword, listing, and advertising tools
 
 **[Viral Launch](https://viral-launch.com)** — Amazon product research and market intelligence; confirm current availability with the provider
+**[Nolyn Amazon product research](https://www.nolyn.ai/tools/amazon-product-research)** - Compare public Amazon listings and buyer feedback.
+- **What it does**: Turns a category or up to three reference ASINs into a sourced competitor report.
+- **Key features**: Listing price and rating comparison, recurring review themes with sample sizes, product ideas to validate.
+- **Pricing**: Free plan includes 100 one-time credits. Sign-in is required to run a report.
+- **Best for**: Sellers comparing products before sourcing or pricing a new listing.
+- **AI capabilities**: Synthesizes available listing and review evidence into a research brief.
 
 ### Trend Analysis & Forecasting
 
