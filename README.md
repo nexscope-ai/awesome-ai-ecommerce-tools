@@ -216,6 +216,8 @@ See [Dynamic Yield](#revenue-optimization) for this use case.
 
 **[Meltwater Influencer Marketing (Klear)](https://www.meltwater.com/en/blog/meltwater-influencer-marketing-user-guide-klear)** — Influencer discovery, campaign management, and measurement within Meltwater.
 
+**[MentionDock](https://mentiondock.com/)** — Turns a product brief into an Instagram or TikTok creator search. Ecommerce teams can review recent posts and use an AI assistant to compare product demonstrations before sending samples.
+
 ---
 
 ## Voice & Conversational Commerce
