@@ -71,6 +71,8 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 
 **[Writesonic](https://writesonic.com)** — Product descriptions, ad copy, blog posts, and marketing content generation
 
+**[WhoaWant: AI Tools for Cross-Border Sellers](https://whoawant.com/en/ecommerce/)** — Task-by-task comparison (product photos, listings, support) with fit/not-fit notes and verified pricing dates. Disclosure: maintained by the submitter.
+
 ### Visual Content Creation
 
 **[OpenAI image generation](https://developers.openai.com/api/docs/guides/image-generation)** — Generate and edit images through supported OpenAI image models and APIs. See the documentation for current models and controls.
