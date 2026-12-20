@@ -88,6 +88,13 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 
 **[Adobe Firefly](https://www.adobe.com/products/firefly.html)** — Adobe’s generative creative tools for images and other media. Check the selected feature’s usage and licensing terms.
 
+**[Ace Data Cloud Studio](https://studio.acedata.cloud/)** — Reference-photo drafting workflow for sellers and small creative teams.
+- **What it does**: Drafts a visual from a supplied product photo and lets a seller share a workflow for customer review.
+- **Key features**: Reference-image generation, configurable art-tool catalog, branded client pages, and eligible prepaid trial cards.
+- **Pricing**: Usage-based. Verify the selected service in the [official billing reference](https://docs.acedata.cloud/en/pricing/overview).
+- **Best for**: Small merchants testing a limited range of reference-photo visuals with a client or reviewer.
+- **AI capabilities**: Image generation and editing modes depend on the selected model. See the [Chinese guide](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx) for source-photo and print checks.
+
 ### Video Content
 
 **[ByteDance Seedance](https://seed.bytedance.com/en/seedance)** — ByteDance’s video generation model family. Use the official model pages for capabilities and supported access routes.
