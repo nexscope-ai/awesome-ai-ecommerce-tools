@@ -87,6 +87,12 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 **[Midjourney](https://www.midjourney.com)** — AI image creation for concept exploration and visual assets; check current models and commercial-use terms.
 
 **[Adobe Firefly](https://www.adobe.com/products/firefly.html)** — Adobe’s generative creative tools for images and other media. Check the selected feature’s usage and licensing terms.
+**[MartLLM](https://martllm.com)** — Product photography and short product-video generation for store listings, with a cost quote returned before each call
+- **What it does**: Turns a product photo or URL into on-model and lifestyle shots, and short clips, in the aspect ratios marketplaces want
+- **Key features**: Product shots from one reference image, 5-second commerce clips, list-ready framing, per-call quote, API plus MCP tools so an agent can batch a catalogue
+- **Access**: No free tier. Every call is quoted first; the quote bounds that call and not a batch
+- **Best for**: Sellers and agencies producing listing imagery at volume, especially where a person cannot photograph every SKU
+- **AI capabilities**: Text-to-image and image-to-image (flux-2-klein-9b), text-to-video and image-to-video (wan-2-2-5b), 395 image and 614 video models behind one key
 
 ### Video Content
 
