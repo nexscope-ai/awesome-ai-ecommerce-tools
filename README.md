@@ -88,6 +88,8 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 
 **[Adobe Firefly](https://www.adobe.com/products/firefly.html)** — Adobe’s generative creative tools for images and other media. Check the selected feature’s usage and licensing terms.
 
+**[CGControl Art词库](https://cgcontrol.cn/prompts)** — Structured e-commerce AI image prompt library (8,178+ tested ArtMD prompts) for product photography, white-background shots, lifestyle scenes, and exploded feature posters, with no-login one-click copy and image-to-prompt search. Use case: Generate repeatable product main images and detail-page visuals by replacing the {{product}} variable.
+
 ### Video Content
 
 **[ByteDance Seedance](https://seed.bytedance.com/en/seedance)** — ByteDance’s video generation model family. Use the official model pages for capabilities and supported access routes.
