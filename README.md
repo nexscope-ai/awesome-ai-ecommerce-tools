@@ -212,6 +212,13 @@ See [Dynamic Yield](#revenue-optimization) for this use case.
 
 **[Sprout Social](https://sproutsocial.com)** — Social media scheduling, monitoring, and analytics
 
+**[Sofia](https://www.sofia-post.com/en/solutions/e-commerce)** - Draft and schedule social posts for product launches, restocks and sales.
+- **What it does**: Turns an online shop’s website content and product photos into posts that the merchant can review before publication.
+- **Key features**: Photo library, caption review, cross-network scheduling and performance reports.
+- **Pricing**: [Free for four posts per network per month](https://www.sofia-post.com/en/pricing), with paid plans starting at €9 per location when billed monthly.
+- **Best for**: Small online shops announcing new stock across multiple social channels.
+- **AI capabilities**: Adapts the shop’s writing style to each network and drafts captions for product photos.
+
 ### Influencer Marketing
 
 **[Meltwater Influencer Marketing (Klear)](https://www.meltwater.com/en/blog/meltwater-influencer-marketing-user-guide-klear)** — Influencer discovery, campaign management, and measurement within Meltwater.
