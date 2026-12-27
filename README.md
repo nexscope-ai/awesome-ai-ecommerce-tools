@@ -87,7 +87,7 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 **[Midjourney](https://www.midjourney.com)** — AI image creation for concept exploration and visual assets; check current models and commercial-use terms.
 
 **[Adobe Firefly](https://www.adobe.com/products/firefly.html)** — Adobe’s generative creative tools for images and other media. Check the selected feature’s usage and licensing terms.
-
+**[Amazon Listing Suppression Guard](https://velvetjourneys.github.io/amazon-listing-suppression-guard/)** — Free open-source (MIT) browser-local QA checker for AI-generated and studio Amazon product images; audits pure RGB(255,255,255) backgrounds, 85% frame fill, synthetic-performer disclosure, 50-SKU batches, and 249-byte EU UTF-8 backend keywords with zero file uploads.
 ### Video Content
 
 **[ByteDance Seedance](https://seed.bytedance.com/en/seedance)** — ByteDance’s video generation model family. Use the official model pages for capabilities and supported access routes.
