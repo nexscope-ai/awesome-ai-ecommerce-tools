@@ -88,6 +88,11 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 
 **[Adobe Firefly](https://www.adobe.com/products/firefly.html)** — Adobe’s generative creative tools for images and other media. Check the selected feature’s usage and licensing terms.
 
+**[APEXER](https://apexerai.com/en)** - E-commerce visual production and store operations workflow platform (not a generic customer-support CRM)
+- **What it does**: Combines 17 live AI visual workflows (white-background main images, batch processing, scene replacement, virtual apparel try-on, Amazon A+ / detail-page sets, product video, and desktop AI Canvas across 15 interface languages) with 7 free, zero-login client-side browser preflight utilities ([apexerai.com/en/free-tools](https://apexerai.com/en/free-tools))
+- **Open-source resources**: MIT pre-upload image & video compliance checklist and Agent Skills ([GitHub](https://github.com/ApexerAI/ecommerce-image-video-preflight-checklist))
+- **Pricing model**: Free zero-upload browser utilities; pay-as-you-go non-expiring CNY credits from CNY 9.90 with no charge on failed runs ([pricing](https://apexerai.com/en/pricing))
+
 ### Video Content
 
 **[ByteDance Seedance](https://seed.bytedance.com/en/seedance)** — ByteDance’s video generation model family. Use the official model pages for capabilities and supported access routes.
