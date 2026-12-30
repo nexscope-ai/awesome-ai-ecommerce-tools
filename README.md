@@ -98,6 +98,8 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 
 **[Synthesia](https://www.synthesia.io)** — Create presenter-style videos with AI avatars and multilingual voice options.
 
+**[AlphaDrama](https://www.getalphadrama.com/ai-commerce-video-studio)** — Browser AI studio that turns 3–6 real product photos into 9:16/16:9/1:1 video ads across 80+ formats with automated packaging-label verification and transparent pre-render credit quotes.
+
 ---
 
 ## Customer Service & Support
