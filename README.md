@@ -128,6 +128,8 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 
 **[Dynamic Yield](https://www.dynamicyield.com)** — Personalization, product recommendations, and experience testing for digital commerce.
 
+**[ChargebackDesk](https://thechargebackdesk.com)** — Stripe chargeback and dispute workflow: inspect disputes, gather evidence, and review responses.
+
 ---
 
 ## Marketing & Advertising
