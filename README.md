@@ -110,6 +110,9 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 
 **[Tidio](https://www.tidio.com)** — Live chat and chatbots specifically designed for online stores
 
+**[QuatroChat](https://quatrochat.com)** — AI chatbot and live chat for online stores that answers from the shop's pages and FAQs, recommends products from a Google Shopping feed and hands conversations to the team.
+
+
 ### Voice Assistants & Voice Commerce
 
 **[Voiceflow](https://www.voiceflow.com)** — Build voice and chat assistants for e-commerce customer service
