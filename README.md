@@ -110,6 +110,13 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 
 **[Tidio](https://www.tidio.com)** — Live chat and chatbots specifically designed for online stores
 
+**[ChatPine](https://chatpine.com/skills)** — Live chat for store policy questions.
+- **What it does**: Turns approved shipping and returns guidance into answers for website visitors.
+- **Key features**: FAQ testing, an embedded chat widget and human handoff.
+- **Pricing**: Free for one site with 100 monthly AI requests. Pro is $29 per month when billed monthly.
+- **Best for**: Small shops that update policies before promotions.
+- **AI capabilities**: Answers questions using the store’s knowledge base.
+
 ### Voice Assistants & Voice Commerce
 
 **[Voiceflow](https://www.voiceflow.com)** — Build voice and chat assistants for e-commerce customer service
