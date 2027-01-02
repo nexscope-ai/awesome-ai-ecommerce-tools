@@ -98,6 +98,8 @@ Maintenance review: November 11, 2026. Prices, model versions, and access limits
 
 **[Synthesia](https://www.synthesia.io)** — Create presenter-style videos with AI avatars and multilingual voice options.
 
+**[GenPlenty](https://genplenty.com/image-to-video)** — Turns a product photo and a camera-motion prompt into a short AI video for a listing or ad. Check the generated label and product shape before publishing.
+
 ---
 
 ## Customer Service & Support
